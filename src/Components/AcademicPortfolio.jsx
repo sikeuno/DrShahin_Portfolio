@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import { publications, conferences } from "../data/academicData";
+import { publications, conferences } from "../Data/academicData";
 
 function AcademicPortfolio() {
   const [activeTab, setActiveTab] = useState("publications");
