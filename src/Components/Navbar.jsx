@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
+import { Link } from "react-scroll";
 
 function Navbar() {
   const [nav, setNav] = useState(false);
@@ -42,7 +43,9 @@ function Navbar() {
               key={id}
               className="px-4 cursor-pointer capitalize font-medium text-purple-500 hover:scale-105 duration-200"
             >
-              {name}
+              <Link to={name} smooth duration={1000} offset={-60}>
+                {name}
+              </Link>
             </li>
           ))}
         </ul>
@@ -60,7 +63,15 @@ function Navbar() {
               key={id}
               className="px-4 py-6 cursor-pointer capitalize text-4xl"
             >
-              {name}
+              <Link
+                onClick={() => setNav(!nav)}
+                to={name}
+                smooth
+                duration={500}
+                offset={-60}
+              >
+                {name}
+              </Link>
             </li>
           ))}
         </ul>
